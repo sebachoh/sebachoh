@@ -1,16 +1,15 @@
-## Hi there 👋
+# 👋 ¡Hola! Soy Sebastián
 
-<!--
-**sebachoh/sebachoh** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Ingeniero Mecatrónico y estudiante de Master en Systèmes Intelligents, Sécurisants et Communicants (IMT Nord Europe, France).  
+💡 Apasionado por la tecnología, la innovación y el arte.  
+🚀 Buscando unir creatividad y ciencia para construir soluciones inteligentes.
 
-Here are some ideas to get you started:
+## 🧠 Áreas de interés
+- Inteligencia Artificial  
+- IoT y Sistemas Embebidos  
+- Desarrollo de Software  
+- Arte generativo y tecnología creativa  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🌐 Encuéntrame
+[LinkedIn](https://linkedin.com/in/tuusuario) | [Portfolio](https://tuweb.com)
+
