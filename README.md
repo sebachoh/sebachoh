@@ -56,3 +56,6 @@ Estoy abierto a colaboraciones, proyectos interdisciplinarios y oportunidades qu
 ---
 
 ### ✨ _"La ingeniería es arte con propósito."_  
+
+![trophy](https://github-profile-trophy.vercel.app/?username=sebachoh&theme=onedark)
+
