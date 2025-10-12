@@ -16,7 +16,7 @@ Actualmente estudio en **Francia 🇫🇷**, donde me especializo en sistemas in
 ## 💻 Technologies & Tools
 
 ### ⚙️ Main Stack
-- **Languages:** Python | JavaScript | C/C++  
+- **Languages:** Python | JavaScript | C/C# 
 - **Web:** Node.js | React | HTML | CSS  
 - **Embedded & IoT:** Arduino | ESP32 | Raspberry Pi  
 - **AI & Data:** Machine Learning | NLP | LLaMA 3 | AnythingLLM | Ollama  
@@ -41,9 +41,9 @@ Actualmente estudio en **Francia 🇫🇷**, donde me especializo en sistemas in
 Estoy abierto a colaboraciones, proyectos interdisciplinarios y oportunidades que unan **tecnología y creatividad**.  
 ✨ ¡Conectemos y creemos algo increíble juntos!
 
-📫 **Email:** [tuemail@example.com]  
-🔗 **LinkedIn:** [linkedin.com/in/tuusuario](https://linkedin.com/in/tuusuario)  
-🌍 **Portfolio:** [sebastianruiz.dev](https://tuweb.com) _(si tienes uno)_
+📫 **Email:** [sebaruiz01@gmail.com]  
+🔗 **LinkedIn:** [https://www.linkedin.com/in/sebastianruizzuluaga-unity/](https://www.linkedin.com/in/sebastianruizzuluaga-unity/)  
+🌍 **Portfolio:** [Aún en construcción]
 
 ---
 
