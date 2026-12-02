@@ -17,7 +17,4 @@
 @keyframes scan{0%{transform:translateX(0);opacity:0}15%,85%{opacity:.9}to{transform:translateX(var(--w));opacity:0}}
 .bar{animation:bar 1.4s cubic-bezier(.23,1,.32,1) .5s backwards;transform-box:fill-box;transform-origin:left}
 @keyframes bar{from{transform:scaleX(0)}}
-.rot{opacity:0;animation:rot 12s ease-in-out 6}
-@keyframes rot{0%{opacity:0;transform:translateY(6px)}4%,30%{opacity:1;transform:none}34%,to{opacity:0;transform:translateY(-6px)}}
-}
-@media (prefers-reduced-motion:reduce){.rot{opacity:0}.rot0{opacity:1}}</style><rect x="3.5" y="0.5" width="206" height="69" rx="13" fill="#0D1117" stroke="#3D444D"/><g transform="translate(21 24) scale(0.8750)" fill="none" stroke="#F0F6FC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="13" height="13" rx="2.5"/><path d="M8 21h10.5A2.5 2.5 0 0 0 21 18.5V8"/></g><text x="57.5" y="32" font-size="16" font-weight="600" fill="#F0F6FC">Portfolio</text><text x="57.5" y="51.5" font-size="13.5" fill="#9198A1">See my work</text></svg>
+}</style><rect x="3.5" y="0.5" width="206" height="69" rx="13" fill="#0D1117" stroke="#3D444D"/><g transform="translate(21 24) scale(0.8750)" fill="none" stroke="#F0F6FC" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="13" height="13" rx="2.5"/><path d="M8 21h10.5A2.5 2.5 0 0 0 21 18.5V8"/></g><text x="57.5" y="32" font-size="16" font-weight="600" fill="#F0F6FC">Portfolio</text><text x="57.5" y="51.5" font-size="13.5" fill="#9198A1">See my work</text></svg>

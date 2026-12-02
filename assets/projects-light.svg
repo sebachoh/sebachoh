@@ -17,7 +17,4 @@
 @keyframes scan{0%{transform:translateX(0);opacity:0}15%,85%{opacity:.9}to{transform:translateX(var(--w));opacity:0}}
 .bar{animation:bar 1.4s cubic-bezier(.23,1,.32,1) .5s backwards;transform-box:fill-box;transform-origin:left}
 @keyframes bar{from{transform:scaleX(0)}}
-.rot{opacity:0;animation:rot 12s ease-in-out 6}
-@keyframes rot{0%{opacity:0;transform:translateY(6px)}4%,30%{opacity:1;transform:none}34%,to{opacity:0;transform:translateY(-6px)}}
-}
-@media (prefers-reduced-motion:reduce){.rot{opacity:0}.rot0{opacity:1}}</style><rect x="3.5" y="0.5" width="206" height="69" rx="13" fill="#FFFFFF" stroke="#D1D9E0"/><g transform="translate(21 24) scale(0.8750)" fill="none" stroke="#1F2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H10l2 2.5h6.5A2.5 2.5 0 0 1 21 10v7.5a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/><path d="m10 12.5-2 1.75L10 16M14 12.5l2 1.75L14 16"/></g><text x="57.5" y="32" font-size="16" font-weight="600" fill="#1F2328">Projects</text><text x="57.5" y="51.5" font-size="13.5" fill="#59636E">Browse my repos</text></svg>
+}</style><rect x="3.5" y="0.5" width="206" height="69" rx="13" fill="#FFFFFF" stroke="#D1D9E0"/><g transform="translate(21 24) scale(0.8750)" fill="none" stroke="#1F2328" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H10l2 2.5h6.5A2.5 2.5 0 0 1 21 10v7.5a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 17.5z"/><path d="m10 12.5-2 1.75L10 16M14 12.5l2 1.75L14 16"/></g><text x="57.5" y="32" font-size="16" font-weight="600" fill="#1F2328">Projects</text><text x="57.5" y="51.5" font-size="13.5" fill="#59636E">Browse my repos</text></svg>

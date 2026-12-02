@@ -14,13 +14,14 @@ os.makedirs(OUT, exist_ok=True)
 
 # ----------------------------------------------------------------- CONTENT --
 NAME = "sebastián ruiz"
-ROLE = "Mechatronics Engineer"
-TAGLINES = [
+ROLE = "Administrateur Réseaux et Systèmes"
+TAGLINES = [  # se escriben letra a letra, una tras otra
+    "Automatisation & IA @ Wiremind.",
     "From sensors to software, and back.",
     "AI, IoT and 5G edge applications.",
     "In Spanish, English and French.",
 ]
-STATUS = ("Based in Lille, France", "Open to collaborations")
+STATUS = ("Lille, France", "IMT Nord Europe · BAC+5")
 
 BUTTONS = {  # nombre de archivo: (icono, título, subtítulo)
     "linkedin": ("linkedin", "LinkedIn", "Connect with me"),
@@ -41,6 +42,20 @@ FEATURE = ("AI that knows the rules", "RAG chatbot · my thesis", "LLaMA 3 · An
 STACK = ["python", "cplusplus", "javascript", "typescript", "react", "nodedotjs",
          "html5", "css", "mysql", "linux", "raspberrypi", "git"]
 LANGS = [("Español", "Native", 1.0), ("English", "C1", 0.82), ("Français", "B2", 0.66)]
+
+# --------------------------------------------------------------- DEGRADADO --
+# Cuatro manchas de color difuminadas: (oscuro, claro). Cambia GRADIENT para elegir.
+GRADIENT = "cafe"
+GRADIENTS = {
+    "original":  dict(dark=["#1F6FEB", "#2EA88F", "#F0883E", "#8957E5"], light=["#9EC5FF", "#9FE3D0", "#FFC79A", "#D4C2FF"]),
+    "oceano":    dict(dark=["#0B3D91", "#0FA3B1", "#1F6FEB", "#2DD4BF"], light=["#A5C8FF", "#9BE7EE", "#C3D9FF", "#B2F1E4"]),
+    "atardecer": dict(dark=["#E0565B", "#F59E0B", "#DB2777", "#F97316"], light=["#FFB4B6", "#FFE08A", "#FFB8D9", "#FFCBA4"]),
+    "aurora":    dict(dark=["#10B981", "#0EA5E9", "#7C3AED", "#22C55E"], light=["#A7F3D0", "#BAE6FD", "#DDD6FE", "#BBF7D0"]),
+    "cafe":      dict(dark=["#7C4A2D", "#C2410C", "#D4A373", "#3F2A1E"], light=["#E6C7A8", "#FFC9A3", "#F3E1C7", "#D9BFA8"]),
+    "colombia":  dict(dark=["#EAB308", "#1D4ED8", "#DC2626", "#F59E0B"], light=["#FDE68A", "#BFDBFE", "#FECACA", "#FDE7B0"]),
+    "neon":      dict(dark=["#D946EF", "#06B6D4", "#8B5CF6", "#EC4899"], light=["#F5C2FB", "#A5F3FC", "#DDD6FE", "#FBCFE8"]),
+    "grafito":   dict(dark=["#30363D", "#58A6FF", "#484F58", "#1F6FEB"], light=["#D0D7DE", "#B6D7FF", "#E6EBF1", "#C8DCFF"]),
+}
 
 # ----------------------------------------------------------------- PALETTE --
 DARK = dict(bg="#0D1117", card="#0D1117", line="#3D444D", fg="#F0F6FC", fg2="#C0C8D1",
@@ -73,10 +88,49 @@ CSS = """@media (prefers-reduced-motion:no-preference){
 @keyframes scan{0%{transform:translateX(0);opacity:0}15%,85%{opacity:.9}to{transform:translateX(var(--w));opacity:0}}
 .bar{animation:bar 1.4s cubic-bezier(.23,1,.32,1) .5s backwards;transform-box:fill-box;transform-origin:left}
 @keyframes bar{from{transform:scaleX(0)}}
-.rot{opacity:0;animation:rot 12s ease-in-out 6}
-@keyframes rot{0%{opacity:0;transform:translateY(6px)}4%,30%{opacity:1;transform:none}34%,to{opacity:0;transform:translateY(-6px)}}
+}"""
+
+
+MEASURED = {  # (texto, tamaño, peso) -> ancho en px, medido en el navegador
+    ("Administrateur Réseaux et Systèmes", 19, 600): 325.3, ("Administrateur Réseaux et Systèmes", 17, 600): 292.8,
+    ("Automatisation & IA @ Wiremind.", 17, 400): 250.7, ("From sensors to software, and back.", 17, 400): 276.3,
+    ("AI, IoT and 5G edge applications.", 17, 400): 249.4, ("In Spanish, English and French.", 17, 400): 236.6,
+    ("Automatisation & IA @ Wiremind.", 15, 400): 225.7, ("From sensors to software, and back.", 15, 400): 248.9,
+    ("AI, IoT and 5G edge applications.", 15, 400): 224.9, ("In Spanish, English and French.", 15, 400): 213.3,
 }
-@media (prefers-reduced-motion:reduce){.rot{opacity:0}.rot0{opacity:1}}"""
+
+
+def width(t, size, weight=400):
+    return MEASURED.get((t, size, weight), round(len(t) * size * (0.55 if weight >= 600 else 0.5), 1))
+
+
+def typewriter(lines, x, y, size, color, cursor):
+    """Frases que se escriben y se borran letra a letra, con cursor. Devuelve (svg, css)."""
+    n, slot = len(lines), 5.0          # segundos por frase
+    total = n * slot
+    pc = lambda sec: f"{sec / total * 100:.2f}%"
+    css, defs, body = [], [], []
+    for i, t in enumerate(lines):
+        w, ch = width(t, size), len(t)
+        typ, hold, dele = 1.6, 2.6, 0.5  # suma < 5 s para no solaparse
+        k_ty = (f"@keyframes ty{i}{{0%{{transform:scaleX(0);animation-timing-function:steps({ch},end)}}"
+                f"{pc(typ)}{{transform:scaleX(1)}}{pc(typ+hold)}{{transform:scaleX(1);animation-timing-function:steps({ch},end)}}"
+                f"{pc(typ+hold+dele)},to{{transform:scaleX(0)}}}}")
+        k_cu = (f"@keyframes cu{i}{{0%{{opacity:1;transform:translateX(0);animation-timing-function:steps({ch},end)}}"
+                f"{pc(typ)}{{transform:translateX({w}px)}}{pc(typ+hold)}{{transform:translateX({w}px);animation-timing-function:steps({ch},end)}}"
+                f"{pc(typ+hold+dele-.01)}{{opacity:1;transform:translateX(0)}}{pc(typ+hold+dele)},to{{opacity:0}}}}")
+        css.append(k_ty + k_cu +
+                   f".ty{i}{{animation:ty{i} {total}s {i*slot}s 6 backwards}}"
+                   f".cu{i}{{animation:cu{i} {total}s {i*slot}s 6 backwards}}")
+        defs.append(f'<clipPath id="tw{i}"><rect class="twc ty{i}" x="{x}" y="{y-size}" width="{w+4}" height="{size*1.5}" '
+                    f'style="transform-box:fill-box;transform-origin:left;{"" if i == 0 else "transform:scaleX(0)"}"/></clipPath>')
+        body.append(f'<text clip-path="url(#tw{i})" x="{x}" y="{y}" font-size="{size}" textLength="{w}" '
+                    f'lengthAdjust="spacingAndGlyphs" fill="{color}">{esc(t)}</text>')
+        body.append(f'<g class="cu{i}" style="opacity:{1 if i == 0 else 0};{"transform:translateX(%spx)" % w if i == 0 else ""}">'
+                    f'<rect class="caret" x="{x+1}" y="{y-size*.82:.1f}" width="2" height="{size*1.05:.1f}" rx="1" fill="{cursor}"/></g>')
+    css.append("@keyframes caret{50%{opacity:0}}.caret{animation:caret 1s step-end 120}")
+    css_s = "@media (prefers-reduced-motion:no-preference){" + "".join(css) + "}"
+    return "<defs>" + "".join(defs) + "</defs>" + "".join(body), css_s
 
 
 def esc(s):
@@ -135,12 +189,10 @@ def hero(p, mobile):
     W, H = (420, 330) if mobile else (846, 296)
     dark = p is DARK
     # Degradado propio: aurora en tonos "café de Colombia + azul Lille".
-    blobs = [
-        (0.12, 0.10, 0.55, "#1F6FEB" if dark else "#9EC5FF", "30px", "18px"),
-        (0.55, 0.00, 0.45, "#2EA88F" if dark else "#9FE3D0", "-40px", "22px"),
-        (0.90, 0.25, 0.40, "#F0883E" if dark else "#FFC79A", "-30px", "-10px"),
-        (0.35, 0.45, 0.35, "#8957E5" if dark else "#D4C2FF", "50px", "-14px"),
-    ]
+    cols = GRADIENTS[GRADIENT]["dark" if dark else "light"]
+    pos = [(0.12, 0.10, 0.55, "30px", "18px"), (0.55, 0.00, 0.45, "-40px", "22px"),
+           (0.90, 0.25, 0.40, "-30px", "-10px"), (0.35, 0.45, 0.35, "50px", "-14px")]
+    blobs = [(cx, cy, r, c, dx, dy) for (cx, cy, r, dx, dy), c in zip(pos, cols)]
     defs = (f'<defs><clipPath id="c"><rect x="1" y="1" width="{W-2}" height="{H-2}" rx="18"/></clipPath>'
             f'<filter id="b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="{38 if not mobile else 28}"/></filter>'
             f'<linearGradient id="f" x1="0" y1="0" x2="0" y2="1">'
@@ -190,15 +242,15 @@ def hero(p, mobile):
     body.append(f'<circle class="pu" cx="{dotx}" cy="{doty}" r="9" fill="{p["accent"]}"/>'
                 f'<circle class="pop" style="animation-delay:.7s" cx="{dotx}" cy="{doty}" r="9" fill="{p["accent"]}"/>')
     body.append(f'<text class="in" style="animation-delay:.15s" x="{nx}" y="{ry}" font-size="{19 if not mobile else 17}" '
-                f'font-weight="600" fill="{p["fg"]}">{esc(ROLE)}</text>')
-    for i, t in enumerate(TAGLINES):
-        body.append(f'<text class="rot rot{i}" style="animation-delay:{i*4}s" x="{nx}" y="{tag_y}" '
-                    f'font-size="{17 if not mobile else 15}" fill="{p["mute"]}">{esc(t)}</text>')
+                f'font-weight="600" textLength="{width(ROLE, 19 if not mobile else 17, 600)}" lengthAdjust="spacingAndGlyphs" '
+                f'fill="{p["fg"]}">{esc(ROLE)}</text>')
+    tw, tw_css = typewriter(TAGLINES, nx, tag_y, 17 if not mobile else 15, p["mute"], p["accent"])
+    body.append(tw)
 
     if mobile:
         sy = 290
         body.append(line_icon("pin", nx, sy - 14, 17, p["mute"]) +
-                    f'<text x="{nx+24}" y="{sy}" font-size="14" fill="{p["mute"]}">{esc(STATUS[0])} · {esc(STATUS[1].lower())}</text>')
+                    f'<text x="{nx+24}" y="{sy}" font-size="14" fill="{p["mute"]}">{esc(STATUS[0])} · {esc(STATUS[1])}</text>')
     else:
         sx = W - 250
         body.append(f'<g class="in" style="animation-delay:.35s">' + line_icon("pin", sx, ry - 15, 17, p["mute"]) +
@@ -206,7 +258,7 @@ def hero(p, mobile):
                     f'<circle cx="{sx+8.5}" cy="{tag_y-5}" r="4" fill="{p["accent"]}" class="glow"/>'
                     f'<text x="{sx+26}" y="{tag_y}" font-size="15" fill="{p["mute"]}">{esc(STATUS[1])}</text></g>')
     label = f"{NAME.title()}, {ROLE}. " + " ".join(TAGLINES) + f" {STATUS[0]}. {STATUS[1]}."
-    return svg(W, H, label, "".join(body), p)
+    return svg(W, H, label, "".join(body), p, tw_css)
 
 
 # ---------------------------------------------------------------- BUTTONS ---
@@ -371,6 +423,15 @@ def write(name, fn):
             with open(os.path.join(OUT, fname), "w") as f:
                 f.write(fn(p, mobile))
 
+
+import sys
+if "--preview" in sys.argv:  # genera un hero por cada degradado en ./gradientes/
+    OUT = os.path.join(HERE, "gradientes"); os.makedirs(OUT, exist_ok=True)
+    for g in GRADIENTS:
+        GRADIENT = g
+        for mode, p in (("dark", DARK), ("light", LIGHT)):
+            open(os.path.join(OUT, f"{g}-{mode}.svg"), "w").write(hero(p, False))
+    print("previews ->", OUT); sys.exit()
 
 write("hero", hero)
 write("cards", cards)
