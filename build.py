@@ -121,7 +121,7 @@ def typewriter(lines, x, y, size, color, cursor):
                 f"{pc(typ+hold+dele-.01)}{{opacity:1;transform:translateX(0)}}{pc(typ+hold+dele)},to{{opacity:0}}}}")
         css.append(k_ty + k_cu +
                    f".ty{i}{{animation:ty{i} {total}s {i*slot}s 6 backwards}}"
-                   f".cu{i}{{animation:cu{i} {total}s {i*slot}s 6 backwards}}")
+                   f".cu{i}{{animation:cu{i} {total}s {i*slot}s 6}}")
         defs.append(f'<clipPath id="tw{i}"><rect class="twc ty{i}" x="{x}" y="{y-size}" width="{w+4}" height="{size*1.5}" '
                     f'style="transform-box:fill-box;transform-origin:left;{"" if i == 0 else "transform:scaleX(0)"}"/></clipPath>')
         body.append(f'<text clip-path="url(#tw{i})" x="{x}" y="{y}" font-size="{size}" textLength="{w}" '
