@@ -1,66 +1,11 @@
-# 👋 Hi, I'm Sebastián Ruiz!
+<p align="center"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:dark)" srcset="assets/hero-m-dark.svg"><source media="(max-width: 1011px)" srcset="assets/hero-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="846" align="top" alt="Sebastián Ruiz, Mechatronics Engineer. From sensors to software, and back. AI, IoT and 5G edge applications. In Spanish, English and French. Based in Lille, France. Open to collaborations."></picture></p>
 
-🎓 **Mechatronics Engineer** | 🎓 **Master in Intelligent, Secure and Communicating Systems (IMT Nord Europe, France)**  
-💡 Passionate about **technology**, **innovation**, and **art**.
+### Hola, I'm Sebastián 👋
 
----
+I'm a mechatronics engineer and a master's student in Intelligent, Secure and Communicating Systems at IMT Nord Europe, in France. I speak Spanish, English and French.
 
-## 🚀 About Me
-I am a multidisciplinary engineer seeking to connect the physical world with the digital one.  
-I enjoy creating solutions that integrate **artificial intelligence**, **electronics**, and **software**, always focusing on aesthetics and user experience.
+I like connecting the physical world with the digital one: embedded systems, IoT, AI and 5G edge apps, always with an eye on aesthetics and the people who use them.
 
-I am currently studying in **France 🇫🇷**, specializing in intelligent systems and secure communications, combining my love for engineering, computer science, and creativity.
+<p align="center"><a href="https://www.linkedin.com/in/sebastianruizzuluaga-ingenieur/"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:dark)" srcset="assets/linkedin-m-dark.svg"><source media="(max-width: 1011px)" srcset="assets/linkedin-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/linkedin-dark.svg"><img src="assets/linkedin-light.svg" width="24%" align="top" alt="LinkedIn. Connect with me"></picture></a><a href="https://sebastianruiz.me/"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:dark)" srcset="assets/portfolio-m-dark.svg"><source media="(max-width: 1011px)" srcset="assets/portfolio-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/portfolio-dark.svg"><img src="assets/portfolio-light.svg" width="24%" align="top" alt="Portfolio. See my work"></picture></a><a href="https://github.com/sebachoh?tab=repositories"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:dark)" srcset="assets/projects-m-dark.svg"><source media="(max-width: 1011px)" srcset="assets/projects-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="24%" align="top" alt="Projects. Browse my repos"></picture></a><a href="mailto:sebaruiz01@gmail.com"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:dark)" srcset="assets/hello-m-dark.svg"><source media="(max-width: 1011px)" srcset="assets/hello-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/hello-dark.svg"><img src="assets/hello-light.svg" width="24%" align="top" alt="Say hola. Send me a note"></picture></a></p>
 
----
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,js,cpp,html,css,nodejs,react,arduino,raspberrypi,mysql" />
-</p>
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,figma,linux,blender,photoshop,vscode" />
-</p>
-
-## 💻 Technologies & Tools
-
-### ⚙️ Main Stack
-- **Languages:** Python | JavaScript | C/C++  
-- **Web:** Node.js | React | HTML | CSS  
-- **Embedded & IoT:** Arduino | ESP32 | Raspberry Pi  
-- **AI & Data:** Machine Learning | NLP | LLaMA 3 | AnythingLLM | Ollama  
-
-### 🧰 Other Tools
-- **Version Control:** Git & GitHub  
-- **Design & Art:** Figma | Blender | Photoshop  
-- **OS:** Linux | macOS | Windows  
-
----
-
-## 🌐 Languages
-| Language | Level |
-|:--------|:-----|
-| 🇪🇸 Spanish | Native |
-| 🇬🇧 English | C1 |
-| 🇫🇷 French | B2 |
-
----
-
-## 🤝 Contact Me
-I am open to collaborations, interdisciplinary projects, and opportunities that combine **technology and creativity**.  
-✨ Let's connect and create something amazing together!
-
-📫 **Email:** [sebaruiz01@gmail.com](mailto:sebaruiz01@gmail.com)  
-🔗 **LinkedIn:** [https://www.linkedin.com/in/sebastianruizzuluaga-unity/](https://www.linkedin.com/in/sebastianruizzuluaga-unity/)  
-🌍 **Portfolio:** [Under Construction]
-
----
-
-## ⚡ Hobbies & Interests
-🎨 Digital art and photography  
-🤖 Robotics and artificial intelligence  
-🎮 Video game development  
-🏋️ Gym and active lifestyle  
-
----
-
-### ✨ _"Engineering is art with purpose."_
+<p align="center"><picture><source media="(max-width: 1011px) and (prefers-color-scheme:dark)" srcset="assets/cards-m-dark.svg"><source media="(max-width: 1011px)" srcset="assets/cards-m-light.svg"><source media="(prefers-color-scheme: dark)" srcset="assets/cards-dark.svg"><img src="assets/cards-light.svg" width="846" align="top" alt="Tools: Arduino, ESP32, Raspberry Pi, Ollama, Blender, Figma. AI that knows the rules: a RAG chatbot, my thesis, built with LLaMA 3 and AnythingLLM. Tech stack: Python, C++, JavaScript, TypeScript, React, Node.js, HTML, CSS, MySQL, Linux, Raspberry Pi, Git. Languages: Spanish native, English C1, French B2."></picture></p>
